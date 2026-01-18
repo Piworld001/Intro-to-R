@@ -1,0 +1,4 @@
+Name,Age,Score
+John,18,92
+Somto,21,55
+Chuks,30,100
